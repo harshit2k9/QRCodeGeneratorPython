@@ -4,7 +4,7 @@ A command-line utility that generates QR codes in **SVG** and **PNG** formats fr
 
 ## Requirements
 
-- Python 3.9 or newer
+- Python
 - Dependencies listed in `requirements.txt`
 
 ## Setup
